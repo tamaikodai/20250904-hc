@@ -1,0 +1,95 @@
+@charset "utf-8";
+@import "https://unpkg.com/ress/dist/ress.min.css";
+
+    .image {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .text-overlay {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+      background-color: rgba(0, 0, 0, 0.5); /* 半透明の背景 */
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+img{
+    width: 100%;
+}
+*{
+    box-sizing:border-box;
+}
+
+body{
+    color: #333;
+}
+
+.inner{
+    width: 1000px;
+    margin: auto;
+}
+
+header{
+    background: url("../img/hero.jpg")center/cover no-repeat;
+    color: #fff;
+    height: 50vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+section{
+    width: 100%;
+    padding: 80px 0;
+}
+section h2{
+    margin-bottom: 1em;
+}
+section p{
+    line-height: 1.8;
+}
+
+section#first{
+    width: 1000px;
+    margin: auto;
+    display: flex;
+    background: url("http://placehold.jp/3d4070/ffffff/400x100.png")  left center no-repeat;
+}
+section#first .inner{
+    width: 500px;
+    margin-right: 0;
+    margin-left: auto;
+}
+section#first p{
+    margin: 1em 0;
+}
+
+section#second .inner,
+section#third .inner{
+    text-align: center;
+}
+section#second p
+section#third p{
+    margin-bottom: 3em;
+}
+
+section#second{
+    background: #f4f4f4;
+    padding-bottom: 0;
+}
+section#second .inner{
+    text-align: center;
+}
+
+footer{
+    background: #eee;
+    text-align: center;
+    padding: 20px 0;
+}
